@@ -1,0 +1,11 @@
+{
+  "name": "Discovery Mode",
+  "description": "Adds a toggle that skips liked Tracks in the queue",
+  "main": "discovery-mode.js",
+  "authors": [
+    {
+      "name": "maelbox",
+      "url": "https://github.com/maelbox"
+    }
+  ]
+}
